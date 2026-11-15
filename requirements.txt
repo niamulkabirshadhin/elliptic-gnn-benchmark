@@ -1,0 +1,8 @@
+# Google Colab already provides torch. Install the rest with: pip install -r requirements.txt
+torch
+torch_geometric
+scikit-learn
+numpy
+pandas
+matplotlib
+networkx
