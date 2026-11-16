@@ -1,0 +1,46 @@
+{
+  "seeds": [
+    0,
+    1,
+    2,
+    3,
+    4
+  ],
+  "epochs": {
+    "GCN": 200,
+    "SAGE": 200,
+    "GAT": 100
+  },
+  "patience": 20,
+  "hidden": 64,
+  "lr": 0.005,
+  "weight_decay": 0.0005,
+  "focal_gamma": 2.0,
+  "illicit_class_id": 1,
+  "counts": {
+    "Training, imbalanced (original)": [
+      2930,
+      22480
+    ],
+    "Training, undersampled": [
+      2930,
+      2930
+    ],
+    "Training, oversampled": [
+      22480,
+      22480
+    ],
+    "Validation": [
+      532,
+      3952
+    ],
+    "Test (time steps 35--49)": [
+      1083,
+      15587
+    ]
+  },
+  "torch": "2.14.1+cu130",
+  "torch_geometric": "2.8.1",
+  "python": "3.13.16",
+  "device": "cuda"
+}
